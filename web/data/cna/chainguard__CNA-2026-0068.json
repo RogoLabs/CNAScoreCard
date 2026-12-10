@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "chainguard",
-    "total_cves": 10,
-    "total_cves_scored": 10,
+    "total_cves": 11,
+    "total_cves_scored": 11,
     "organizationName": "Chainguard, Inc.",
     "scope": "Chainguard Containers/Libraries/VMs, tooling, and vulnerabilities introduced by our packaging or patching of Wolfi packages (upstream flaws in packaged software excluded).<br/><br/>Additionally, vulnerabilities in open source projects identified through the Athena coalition, where upstream has remediated without an assigned identifier, or where no maintainer is active, and no more specific CNA covers the project.",
     "advisories": [
@@ -36,31 +36,44 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 90,
-  "active_cna_count": 387,
-  "percentile": 77.0,
+  "rank": 99,
+  "active_cna_count": 388,
+  "percentile": 74.7,
   "cna_scoring": [
     {
-      "total_cves": 10,
-      "total_cves_scored": 10,
-      "recent_cves_count": 10,
-      "overall_average_score": 85.0,
+      "total_cves": 11,
+      "total_cves_scored": 11,
+      "recent_cves_count": 11,
+      "overall_average_score": 84.55,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 5.0,
+      "average_patchinfo": 4.55,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 50.0,
+      "percent_patchinfo": 45.45,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-147385",
+      "assigningCna": "chainguard",
+      "datePublished": "2026-12-09",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-144425",
       "assigningCna": "chainguard",
