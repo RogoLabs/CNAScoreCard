@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "chainguard",
-    "total_cves": 12,
-    "total_cves_scored": 12,
+    "total_cves": 14,
+    "total_cves_scored": 14,
     "organizationName": "Chainguard, Inc.",
     "scope": "Chainguard Containers/Libraries/VMs, tooling, and vulnerabilities introduced by our packaging or patching of Wolfi packages (upstream flaws in packaged software excluded).<br/><br/>Additionally, vulnerabilities in open source projects identified through the Athena coalition, where upstream has remediated without an assigned identifier, or where no maintainer is active, and no more specific CNA covers the project.",
     "advisories": [
@@ -36,31 +36,57 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 100,
-  "active_cna_count": 390,
-  "percentile": 74.6,
+  "rank": 103,
+  "active_cna_count": 391,
+  "percentile": 73.9,
   "cna_scoring": [
     {
-      "total_cves": 12,
-      "total_cves_scored": 12,
-      "recent_cves_count": 12,
-      "overall_average_score": 84.17,
+      "total_cves": 14,
+      "total_cves_scored": 14,
+      "recent_cves_count": 14,
+      "overall_average_score": 83.57,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
       "average_software_identification": 0.0,
       "average_severity_context": 15.0,
-      "average_patchinfo": 4.17,
+      "average_patchinfo": 3.57,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
       "percent_software_identification": 0.0,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 41.67,
+      "percent_patchinfo": 35.71,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-144425",
+      "assigningCna": "chainguard",
+      "datePublished": "2026-12-03",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-149533",
+      "assigningCna": "chainguard",
+      "datePublished": "2026-12-10",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-147385",
       "assigningCna": "chainguard",
@@ -75,9 +101,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-144425",
+      "cveId": "CVE-2026-122268",
       "assigningCna": "chainguard",
-      "datePublished": "2026-12-03",
+      "datePublished": "2026-12-15",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-122267",
+      "assigningCna": "chainguard",
+      "datePublished": "2026-11-05",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -114,9 +153,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-149533",
+      "cveId": "CVE-2026-150269",
       "assigningCna": "chainguard",
-      "datePublished": "2026-12-10",
+      "datePublished": "2026-12-15",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-141356",
+      "assigningCna": "chainguard",
+      "datePublished": "2026-12-03",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -140,7 +192,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-105767",
+      "cveId": "CVE-2026-105768",
       "assigningCna": "chainguard",
       "datePublished": "2026-10-05",
       "totalCveScore": 90,
@@ -166,6 +218,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-105767",
+      "assigningCna": "chainguard",
+      "datePublished": "2026-10-05",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-105766",
       "assigningCna": "chainguard",
       "datePublished": "2026-10-05",
@@ -176,45 +241,6 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-105768",
-      "assigningCna": "chainguard",
-      "datePublished": "2026-10-05",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-122267",
-      "assigningCna": "chainguard",
-      "datePublished": "2026-11-05",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-141356",
-      "assigningCna": "chainguard",
-      "datePublished": "2026-12-03",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
       }
     }
   ]
