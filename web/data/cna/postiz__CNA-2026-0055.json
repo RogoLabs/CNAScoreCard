@@ -4,14 +4,19 @@
     "total_cves": 40,
     "total_cves_scored": 40,
     "organizationName": "Postiz",
-    "scope": "Postiz products and projects only including: the core repository for postiz-app (github.com/gitroomhq/postiz-app); all gitroomhq repositories that are official components, tooling, or integrations of Postiz; official Postiz container images published under gitroomhq on GHCR; official Postiz CLI tools and NPM packages (NPM org: @postiz); Postiz-Cloud related infrastructure and services. (API, Frontend, Configurations etc.); and plugins for Postiz maintained within the gitroomhq organization.",
+    "scope": "All official products, projects, and services developed, maintained, or provided by Postiz, such as Postiz Cloud, the Postiz open-source application and its plugins and integrations on GitHub, and official releases distributed through platforms such as npm and GitHub Container Registry.",
     "advisories": [
       {
         "label": "Advisories",
         "url": "https://postiz.gadvisory.org/advisories"
       }
     ],
-    "email": [],
+    "email": [
+      {
+        "label": "Email",
+        "emailAddr": "contact@gplatform.org"
+      }
+    ],
     "officialCnaID": "CNA-2026-0055",
     "cnaTypes": [
       "Vendor",
@@ -55,6 +60,19 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-107761",
+      "assigningCna": "postiz",
+      "datePublished": "2026-10-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
     {
       "cveId": "CVE-2026-150489",
       "assigningCna": "postiz",
@@ -189,19 +207,6 @@
       "cveId": "CVE-2026-150703",
       "assigningCna": "postiz",
       "datePublished": "2026-12-12",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-107761",
-      "assigningCna": "postiz",
-      "datePublished": "2026-10-11",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
